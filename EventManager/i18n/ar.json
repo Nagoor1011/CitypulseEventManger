@@ -1,0 +1,25 @@
+{
+  "search_placeholder": "Search events...",
+  "favorites": "Favorites",
+  "profile": {
+    "title": "Profile"
+  },
+  "login": {
+    "title": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Login"
+  },
+  "home": {
+    "title": "Home",
+    "search": "Search",
+    "city": "City",
+    "searchButton": "Search",
+    "loading": "Loading...",
+    "noEvents": "No events found"
+  },
+  "eventDetails": {
+    "title": "Event Details",
+    "buyTickets": "Buy Tickets"
+  }
+}
